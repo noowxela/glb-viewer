@@ -40,3 +40,13 @@ Verify viewer changes in the browser at http://localhost:3000/.
 ## Attribution
 
 When shipping or changing the bundled 911 model, keep [CREDITS.md](../CREDITS.md) and the on-page footer credit accurate (CC BY-SA 4.0 requires credit + note of changes).
+
+## Verification and rules
+
+After changing `client/`, prove the viewer still works with [`.cursor/skills/verify-glb-viewer/SKILL.md`](../.cursor/skills/verify-glb-viewer/SKILL.md).
+
+| Rule | Enforced by |
+| --- | --- |
+| Type errors do not reach `main` | `npm run check` in CI `.github/workflows/ci.yml` |
+| The GitHub Pages client build succeeds | `npm run build:pages` in CI `.github/workflows/ci.yml` |
+| Keep the bundled 911 credit accurate | review only |
